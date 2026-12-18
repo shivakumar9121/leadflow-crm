@@ -16,7 +16,9 @@ if "folder" not in st.session_state:
 path = Path(st.session_state.folder.name) / "crm.db"
 model = "rules"
 st.sidebar.caption("Offline rules · Session-only SQLite database")
-st.sidebar.link_button("Download the 3:40 walkthrough", "https://github.com/shivakumar9121/leadflow-crm/raw/main/Leadflow-Demo.mp4")
+with st.sidebar.expander("Narrated demo (3:40)"):
+    st.video("Leadflow-Final.mp4")
+    st.link_button("Download walkthrough", "https://raw.githubusercontent.com/shivakumar9121/leadflow-crm/main/Leadflow-Final.mp4")
 case = st.sidebar.selectbox("Example", {"Hot":1,"Warm":7,"Cold":15,"Injection":25,"Opt-out":29})
 i = {"Hot":1,"Warm":7,"Cold":15,"Injection":25,"Opt-out":29}[case]
 with st.form("capture"):

@@ -2,11 +2,13 @@
 
 A sales inbox for a small technology services team. Paste a synthetic Instagram DM or web enquiry, inspect the evidence behind its priority and see exactly what would go out to the prospect.
 
-[Watch the 3:40 demo](Leadflow-Demo.mp4) · [Evaluation](results.md) · [Analysis and reflection](analysis.md) · [Scoring](rubric.md) · [Product brief](product.md)
+[Open live dashboard](https://leadflow-shivakumar.streamlit.app/) | [Narrated demo (3:40)](https://raw.githubusercontent.com/shivakumar9121/leadflow-crm/main/Leadflow-Final.mp4) · [Evaluation](results.md) · [Analysis and reflection](analysis.md) · [Scoring](rubric.md) · [Product brief](product.md)
+
+The walkthrough covers Hot (0:13), Warm (1:10), Cold (1:58) and prompt injection (2:37). Expand a record to see its activity history. Review is a separate flag, so the injection case counts toward both Cold and Review.
 
 ## Hosted demo
 
-Use hosted.py as the Streamlit Community Cloud entry point. Each session uses a temporary SQLite database and synthetic contact addresses. The sidebar offers the silent walkthrough recorded with a separate demo interface using the same workflow. The hosted version uses offline rules and simulated delivery. Use dashboard.py locally for Ollama.
+Use hosted.py as the Streamlit Community Cloud entry point. Each session uses a temporary SQLite database and synthetic contact addresses. The narrated demo in the sidebar uses edited screen captures of the deployed dashboard. The hosted version uses offline rules and simulated delivery. Use dashboard.py locally for Ollama.
 
 ## Run locally
 
@@ -64,5 +66,5 @@ Python keeps adapters, policy and evaluation in one process. Pydantic validates 
 
 ## AI assistance
 
-OpenAI Codex drafted the architecture, implementation, tests, synthetic cases, example prompt responses, documents and rendered walkthrough, and ran the local checks. The replay comparison shares context with the labels. It needs independent validation before use in a sales workflow.
+OpenAI Codex drafted the architecture, implementation, tests, synthetic cases, example prompt responses, documents and rendered walkthrough, and ran the local checks. Codex also helped script and edit the hosted demo using my recorded narration. The replay comparison shares context with the labels. It needs independent validation before use in a sales workflow.
 
