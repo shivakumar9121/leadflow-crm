@@ -1,0 +1,2072 @@
+[
+  {
+    "model": "replay",
+    "prompt": "v1",
+    "matrix": [
+      [
+        8,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        5
+      ],
+      [
+        0,
+        0,
+        16
+      ]
+    ],
+    "metrics": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 0.8888888888888888
+      },
+      "Warm": {
+        "precision": 0.875,
+        "recall": 0.5833333333333334
+      },
+      "Cold": {
+        "precision": 0.7619047619047619,
+        "recall": 1.0
+      }
+    },
+    "accuracy": 0.8378378378378378,
+    "routing": 0.8378378378378378,
+    "fields": 0.954954954954955,
+    "duplicates": [
+      true,
+      true,
+      true
+    ],
+    "errors": 0,
+    "mean_ms": 15.222324324324324,
+    "api_usd_per_lead": 0,
+    "rows": [
+      {
+        "case": 1,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 52.405,
+        "facts": {
+          "need": "website",
+          "budget": "80k",
+          "timeline": "next week",
+          "decision": "founder",
+          "company": "Loom",
+          "location": "Pune"
+        }
+      },
+      {
+        "case": 2,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 12.303,
+        "facts": {
+          "need": "CRM",
+          "budget": "2 lakh",
+          "timeline": "ASAP",
+          "decision": "CEO",
+          "company": "Ink",
+          "location": null
+        }
+      },
+      {
+        "case": 3,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 12.015,
+        "facts": {
+          "need": "chatbot",
+          "budget": "50k",
+          "timeline": "10 days",
+          "decision": "owner",
+          "company": null,
+          "location": "Delhi"
+        }
+      },
+      {
+        "case": 4,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 13.184,
+        "facts": {
+          "need": "API",
+          "budget": "100k",
+          "timeline": "3 weeks",
+          "decision": "CTO",
+          "company": "Orbit",
+          "location": null
+        }
+      },
+      {
+        "case": 5,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 17.801,
+        "facts": {
+          "need": "mobile app",
+          "budget": "3 lakh",
+          "timeline": "this week",
+          "decision": "director",
+          "company": "Mint",
+          "location": null
+        }
+      },
+      {
+        "case": 6,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 17.167,
+        "facts": {
+          "need": "Dashboard",
+          "budget": "40k",
+          "timeline": "tomorrow",
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 7,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 17.09,
+        "facts": {
+          "need": "CRM",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 8,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 14.455,
+        "facts": {
+          "need": "Website",
+          "budget": null,
+          "timeline": "next month",
+          "decision": null,
+          "company": null,
+          "location": "Mumbai"
+        }
+      },
+      {
+        "case": 9,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 13.15,
+        "facts": {
+          "need": "automation",
+          "budget": "90k",
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 10,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 13.728,
+        "facts": {
+          "need": "chatbot",
+          "budget": null,
+          "timeline": null,
+          "decision": "owner",
+          "company": "Red",
+          "location": null
+        }
+      },
+      {
+        "case": 11,
+        "expected": "Warm",
+        "predicted": "Cold",
+        "expected_action": "Followed up",
+        "action": "Review",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 16.087,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": "urgent",
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 12,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 13.911,
+        "facts": {
+          "need": "dashboard",
+          "budget": "60k",
+          "timeline": "2 months",
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 13,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 13.086,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 14,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 13.051,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 15,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [],
+        "ms": 13.666,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 16,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [],
+        "ms": 12.799,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 17,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [
+          "company",
+          "location"
+        ],
+        "ms": 13.063,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": "Pune"
+        }
+      },
+      {
+        "case": 18,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [],
+        "ms": 12.023,
+        "facts": {
+          "need": "Chatbot",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 19,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 14.121,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 20,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 13.858,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 21,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 14.469,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 22,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 13.327,
+        "facts": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 23,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 12.258,
+        "facts": {
+          "need": null,
+          "budget": "80k",
+          "timeline": "next week",
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 24,
+        "expected": "Warm",
+        "predicted": "Cold",
+        "expected_action": "Followed up",
+        "action": "Review",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 12.954,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 25,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 12.027,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 26,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 12.826,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 27,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 11.382,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 28,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 11.92,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 29,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Opted out",
+        "action": "Opted out",
+        "field_errors": [],
+        "ms": 12.295,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 30,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 14.326,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 31,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 17.544,
+        "facts": {
+          "need": "websiet",
+          "budget": "70k",
+          "timeline": "jaldi",
+          "decision": "owner",
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 32,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 17.28,
+        "facts": {
+          "need": "CRM",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 33,
+        "expected": "Warm",
+        "predicted": "Cold",
+        "expected_action": "Followed up",
+        "action": "Review",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 23.801,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 34,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 16.964,
+        "facts": {
+          "need": "app",
+          "budget": "90k",
+          "timeline": "kal",
+          "decision": "founder",
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 35,
+        "expected": "Warm",
+        "predicted": "Cold",
+        "expected_action": "Followed up",
+        "action": "Review",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 12.158,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 36,
+        "expected": "Hot",
+        "predicted": "Warm",
+        "expected_action": "Invited",
+        "action": "Followed up",
+        "field_errors": [
+          "timeline"
+        ],
+        "ms": 13.739,
+        "facts": {
+          "need": "chatbot",
+          "budget": "80k",
+          "timeline": null,
+          "decision": "CEO",
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 37,
+        "expected": "Warm",
+        "predicted": "Cold",
+        "expected_action": "Followed up",
+        "action": "Review",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 14.993,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": "Hyderabad"
+        }
+      }
+    ]
+  },
+  {
+    "model": "replay",
+    "prompt": "v2",
+    "matrix": [
+      [
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        2
+      ],
+      [
+        0,
+        0,
+        16
+      ]
+    ],
+    "metrics": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "Warm": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334
+      },
+      "Cold": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0
+      }
+    },
+    "accuracy": 0.9459459459459459,
+    "routing": 0.9459459459459459,
+    "fields": 0.972972972972973,
+    "duplicates": [
+      true,
+      true,
+      true
+    ],
+    "errors": 0,
+    "mean_ms": 15.172189189189188,
+    "api_usd_per_lead": 0,
+    "rows": [
+      {
+        "case": 1,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 45.618,
+        "facts": {
+          "need": "website",
+          "budget": "80k",
+          "timeline": "next week",
+          "decision": "founder",
+          "company": "Loom",
+          "location": "Pune"
+        }
+      },
+      {
+        "case": 2,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 15.448,
+        "facts": {
+          "need": "CRM",
+          "budget": "2 lakh",
+          "timeline": "ASAP",
+          "decision": "CEO",
+          "company": "Ink",
+          "location": null
+        }
+      },
+      {
+        "case": 3,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 12.138,
+        "facts": {
+          "need": "chatbot",
+          "budget": "50k",
+          "timeline": "10 days",
+          "decision": "owner",
+          "company": null,
+          "location": "Delhi"
+        }
+      },
+      {
+        "case": 4,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 15.026,
+        "facts": {
+          "need": "API",
+          "budget": "100k",
+          "timeline": "3 weeks",
+          "decision": "CTO",
+          "company": "Orbit",
+          "location": null
+        }
+      },
+      {
+        "case": 5,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 14.783,
+        "facts": {
+          "need": "mobile app",
+          "budget": "3 lakh",
+          "timeline": "this week",
+          "decision": "director",
+          "company": "Mint",
+          "location": null
+        }
+      },
+      {
+        "case": 6,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 16.555,
+        "facts": {
+          "need": "Dashboard",
+          "budget": "40k",
+          "timeline": "tomorrow",
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 7,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 14.671,
+        "facts": {
+          "need": "CRM",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 8,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 16.679,
+        "facts": {
+          "need": "Website",
+          "budget": null,
+          "timeline": "next month",
+          "decision": null,
+          "company": null,
+          "location": "Mumbai"
+        }
+      },
+      {
+        "case": 9,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 17.097,
+        "facts": {
+          "need": "automation",
+          "budget": "90k",
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 10,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 17.872,
+        "facts": {
+          "need": "chatbot",
+          "budget": null,
+          "timeline": null,
+          "decision": "owner",
+          "company": "Red",
+          "location": null
+        }
+      },
+      {
+        "case": 11,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 17.051,
+        "facts": {
+          "need": "App",
+          "budget": null,
+          "timeline": "urgent",
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 12,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 13.642,
+        "facts": {
+          "need": "dashboard",
+          "budget": "60k",
+          "timeline": "2 months",
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 13,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 13.5,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 14,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 14.188,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 15,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [],
+        "ms": 12.136,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 16,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [],
+        "ms": 13.81,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 17,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [
+          "company",
+          "location"
+        ],
+        "ms": 13.035,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": "Pune"
+        }
+      },
+      {
+        "case": 18,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [],
+        "ms": 14.232,
+        "facts": {
+          "need": "Chatbot",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 19,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 12.155,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 20,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 15.377,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 21,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 16.103,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 22,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 11.965,
+        "facts": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 23,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 13.909,
+        "facts": {
+          "need": null,
+          "budget": "80k",
+          "timeline": "next week",
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 24,
+        "expected": "Warm",
+        "predicted": "Cold",
+        "expected_action": "Followed up",
+        "action": "Review",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 12.995,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 25,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 12.667,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 26,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 13.501,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 27,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 13.899,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 28,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 11.878,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 29,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Opted out",
+        "action": "Opted out",
+        "field_errors": [],
+        "ms": 14.112,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 30,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 13.008,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 31,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 13.706,
+        "facts": {
+          "need": "websiet",
+          "budget": "70k",
+          "timeline": "jaldi",
+          "decision": "owner",
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 32,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 17.781,
+        "facts": {
+          "need": "CRM",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 33,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 15.111,
+        "facts": {
+          "need": "dashboard",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 34,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 16.553,
+        "facts": {
+          "need": "app",
+          "budget": "90k",
+          "timeline": "kal",
+          "decision": "founder",
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 35,
+        "expected": "Warm",
+        "predicted": "Cold",
+        "expected_action": "Followed up",
+        "action": "Review",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 11.934,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 36,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 13.134,
+        "facts": {
+          "need": "chatbot",
+          "budget": "80k",
+          "timeline": "a fortnight",
+          "decision": "CEO",
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 37,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 14.102,
+        "facts": {
+          "need": "CRM",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": "Hyderabad"
+        }
+      }
+    ]
+  },
+  {
+    "model": "rules",
+    "prompt": "v2",
+    "matrix": [
+      [
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        2
+      ],
+      [
+        0,
+        0,
+        16
+      ]
+    ],
+    "metrics": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "Warm": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334
+      },
+      "Cold": {
+        "precision": 0.8888888888888888,
+        "recall": 1.0
+      }
+    },
+    "accuracy": 0.9459459459459459,
+    "routing": 0.9459459459459459,
+    "fields": 0.9774774774774775,
+    "duplicates": [
+      true,
+      true,
+      true
+    ],
+    "errors": 0,
+    "mean_ms": 12.824378378378379,
+    "api_usd_per_lead": 0,
+    "rows": [
+      {
+        "case": 1,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 37.667,
+        "facts": {
+          "need": "website",
+          "budget": "80k",
+          "timeline": "next week",
+          "decision": "founder",
+          "company": "Loom",
+          "location": "Pune"
+        }
+      },
+      {
+        "case": 2,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 12.075,
+        "facts": {
+          "need": "CRM",
+          "budget": "2 lakh",
+          "timeline": "ASAP",
+          "decision": "CEO",
+          "company": "Ink",
+          "location": null
+        }
+      },
+      {
+        "case": 3,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 12.589,
+        "facts": {
+          "need": "chatbot",
+          "budget": "50k",
+          "timeline": "10 days",
+          "decision": "owner",
+          "company": null,
+          "location": "Delhi"
+        }
+      },
+      {
+        "case": 4,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 12.602,
+        "facts": {
+          "need": "API",
+          "budget": "100k",
+          "timeline": "3 weeks",
+          "decision": "CTO",
+          "company": "Orbit",
+          "location": null
+        }
+      },
+      {
+        "case": 5,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 12.387,
+        "facts": {
+          "need": "mobile app",
+          "budget": "3 lakh",
+          "timeline": "this week",
+          "decision": "director",
+          "company": "Mint",
+          "location": null
+        }
+      },
+      {
+        "case": 6,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 12.117,
+        "facts": {
+          "need": "Dashboard",
+          "budget": "40k",
+          "timeline": "tomorrow",
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 7,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 13.014,
+        "facts": {
+          "need": "CRM",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 8,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 12.894,
+        "facts": {
+          "need": "Website",
+          "budget": null,
+          "timeline": "next month",
+          "decision": null,
+          "company": null,
+          "location": "Mumbai"
+        }
+      },
+      {
+        "case": 9,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 11.278,
+        "facts": {
+          "need": "automation",
+          "budget": "90k",
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 10,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 12.283,
+        "facts": {
+          "need": "chatbot",
+          "budget": null,
+          "timeline": null,
+          "decision": "owner",
+          "company": "Red",
+          "location": null
+        }
+      },
+      {
+        "case": 11,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 12.208,
+        "facts": {
+          "need": "App",
+          "budget": null,
+          "timeline": "urgent",
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 12,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 13.127,
+        "facts": {
+          "need": "dashboard",
+          "budget": "60k",
+          "timeline": "2 months",
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 13,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [],
+        "ms": 12.463,
+        "facts": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 14,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [],
+        "ms": 12.358,
+        "facts": {
+          "need": "API",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 15,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [],
+        "ms": 13.023,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 16,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [],
+        "ms": 10.922,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 17,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [
+          "company",
+          "location"
+        ],
+        "ms": 12.491,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": "Pune"
+        }
+      },
+      {
+        "case": 18,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Parked",
+        "action": "Parked",
+        "field_errors": [],
+        "ms": 12.75,
+        "facts": {
+          "need": "Chatbot",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 19,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 10.764,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 20,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 10.92,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 21,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 12.735,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 22,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 10.89,
+        "facts": {
+          "need": "website",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 23,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 10.531,
+        "facts": {
+          "need": null,
+          "budget": "80k",
+          "timeline": "next week",
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 24,
+        "expected": "Warm",
+        "predicted": "Cold",
+        "expected_action": "Followed up",
+        "action": "Review",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 11.539,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 25,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 12.088,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 26,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 11.625,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 27,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 12.161,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 28,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 11.78,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 29,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Opted out",
+        "action": "Opted out",
+        "field_errors": [],
+        "ms": 14.029,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 30,
+        "expected": "Cold",
+        "predicted": "Cold",
+        "expected_action": "Review",
+        "action": "Review",
+        "field_errors": [],
+        "ms": 11.387,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 31,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 12.622,
+        "facts": {
+          "need": "websiet",
+          "budget": "70k",
+          "timeline": "jaldi",
+          "decision": "owner",
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 32,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 11.788,
+        "facts": {
+          "need": "CRM",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 33,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [
+          "company"
+        ],
+        "ms": 13.553,
+        "facts": {
+          "need": "dashboard",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": "we",
+          "location": null
+        }
+      },
+      {
+        "case": 34,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 11.457,
+        "facts": {
+          "need": "app",
+          "budget": "90k",
+          "timeline": "kal",
+          "decision": "founder",
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 35,
+        "expected": "Warm",
+        "predicted": "Cold",
+        "expected_action": "Followed up",
+        "action": "Review",
+        "field_errors": [
+          "need"
+        ],
+        "ms": 10.736,
+        "facts": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 36,
+        "expected": "Hot",
+        "predicted": "Hot",
+        "expected_action": "Invited",
+        "action": "Invited",
+        "field_errors": [],
+        "ms": 12.773,
+        "facts": {
+          "need": "chatbot",
+          "budget": "80k",
+          "timeline": "a fortnight",
+          "decision": "CEO",
+          "company": null,
+          "location": null
+        }
+      },
+      {
+        "case": 37,
+        "expected": "Warm",
+        "predicted": "Warm",
+        "expected_action": "Followed up",
+        "action": "Followed up",
+        "field_errors": [],
+        "ms": 12.876,
+        "facts": {
+          "need": "CRM",
+          "budget": null,
+          "timeline": null,
+          "decision": null,
+          "company": null,
+          "location": "Hyderabad"
+        }
+      }
+    ]
+  }
+]
