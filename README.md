@@ -2,7 +2,11 @@
 
 A sales inbox for a small technology services team. Paste a synthetic Instagram DM or web enquiry, inspect the evidence behind its priority and see exactly what would go out to the prospect.
 
-[Watch the 3:18 captioned replay](walkthrough.mp4) · [Evaluation](results.md) · [Analysis and reflection](analysis.md) · [Scoring](rubric.md) · [Product brief](product.md)
+[Watch the 3:40 demo](Leadflow-Demo.mp4) · [Evaluation](results.md) · [Analysis and reflection](analysis.md) · [Scoring](rubric.md) · [Product brief](product.md)
+
+## Hosted demo
+
+Use hosted.py as the Streamlit Community Cloud entry point. Each session uses a temporary SQLite database and synthetic contact addresses. The sidebar offers the silent walkthrough recorded with a separate demo interface using the same workflow. The hosted version uses offline rules and simulated delivery. Use dashboard.py locally for Ollama.
 
 ## Run locally
 
@@ -19,7 +23,7 @@ Select a sidebar example and click **Process enquiry**. Expand a CRM row to insp
 
 **Live qualification** requires a running Ollama service. Pull gemma3:1b with `ollama pull gemma3:1b`, select it in the sidebar and run `python evaluate.py gemma3:1b` to write live.json and live.md. MODEL changes the sidebar model. OLLAMA_HOST accepts a full URL, default http://127.0.0.1:11434. Check the error count before using results. On exhaustion the workflow routes to review. No keys required.
 
-The default rules mode works without network access. The default evaluation also replays two sets of example LLM extractions. See [scope and limitations](analysis.md) before interpreting these numbers. The MP4 is a rendered walkthrough from demo.py using real workflow outputs. To regenerate on Windows with Arial installed, install Pillow and opencv-python and run `python demo.py`.
+The default rules mode works without network access. The default evaluation also replays two sets of example LLM extractions. See [scope and limitations](analysis.md) before interpreting these numbers. The older walkthrough.mp4 is a rendered walkthrough from demo.py using real workflow outputs. To regenerate on Windows with Arial installed, install Pillow and opencv-python and run `python demo.py`.
 
 ## How an event moves
 
@@ -61,3 +65,4 @@ Python keeps adapters, policy and evaluation in one process. Pydantic validates 
 ## AI assistance
 
 OpenAI Codex drafted the architecture, implementation, tests, synthetic cases, example prompt responses, documents and rendered walkthrough, and ran the local checks. The replay comparison shares context with the labels. It needs independent validation before use in a sales workflow.
+
